@@ -1,0 +1,15 @@
+{
+  "name": "medal-exchange",
+  "version": "1.0.0",
+  "description": "简单的奖章兑换系统示例",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "body-parser": "~1.20.0",
+    "ejs": "~3.1.9",
+    "express": "~4.18.2",
+    "express-session": "~1.17.3"
+  }
+}
